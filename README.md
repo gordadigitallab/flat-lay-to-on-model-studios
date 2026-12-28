@@ -2,14 +2,15 @@
 
 Yes, a studio can do this for you. You send flat lays, hanger shots or ghost mannequin photos. The studio puts the garments on AI-generated models, checks the images and sends you finished files. You don't need to learn an app or book a photoshoot.
 
-The 14 studios below say on their own sites that they do this work for clothing brands. The list is alphabetical and isn't a ranking. Nobody pays to be on it. It's kept by Gorda Digital Lab, which is one of the studios listed.
+The 17 studios below say on their own sites that they do this work for clothing brands. The list is alphabetical and isn't a ranking. Nobody pays to be on it. It's kept by Gorda Digital Lab, which is one of the studios listed.
 
-We read these pages on December 23 and 27, 2026. We haven't ordered test images from the other studios, so this is what each one says about its own work.
+We read these pages between December 23 and 28, 2026. We haven't ordered test images from the other studios, so this is what each one says about its own work.
 
 | Studio | Based in | Photos you can send | Who checks the images | How it starts |
 |---|---|---|---|---|
 | [8M Studio](https://8mstudio.com/) | Not stated. Works with brands in Europe, the UK and the US | Flat lays, packshots, ghost mannequin shots, old shoots | A person checks every image before delivery | Free samples |
 | [Advertflair](https://advertflair.ai/fashion) | Brooklyn, New York, and Chennai, India | Garment images and reference shots, uploaded to its portal | Its quality team checks the garment, then the images are retouched | Pilot on 10 styles |
+| [AI Studio](https://aistudio.com.sg/ai-photoshoot/fashion.html) | Singapore. Works with brands worldwide | Photos of the garment | A creative director checks every image | Free four-shot sample |
 | [Bilder Studio](https://bilder-studio.com/ai-fashion-photography/) | Manchester, UK | Clear photos of the pieces, or the pieces themselves | One person directs, retouches and finishes each image | Paid pilot |
 | [DigitalX Studio](https://digitalxstudiosrl.com/en/ai-on-model-photography) | Bergamo, Italy | Flat lays, ghost mannequin or hanger photos | Each image is compared with the source photos | Test on a few pieces |
 | [Dreamshot](https://dreamshot.io/ai-fashion) | New York, Madrid and Bilbao | Flat lays, mannequin shots, garment details, samples | Retouchers compare each garment with your originals | Pilot on a few garments |
@@ -17,6 +18,8 @@ We read these pages on December 23 and 27, 2026. We haven't ordered test images 
 | [GQ Studios](https://www.gqstudios.co.uk/on-model-imagery/) | Manchester, UK | Ghost mannequin or flat lay files | Its team reviews and retouches every image | Not stated |
 | [Jinkō-Mage](https://jinkomage.com/) | Bengaluru, India, and Vezzano, Italy | Flat lays and mannequin shots | Three people pass every image | First sample free |
 | [Kaptured](https://kaptured.ai/how-it-works/) | Not stated. Covers US and India time zones | Product photos, phone photos are fine | A person checks every image, retouched by hand | Free call |
+| [Olli Studio](https://olliforbrands.com/faq) | Nine cities in five countries, including Frisco in the US | Flat lays, ghost mannequin, hanger shots, packshots | A person checks color, print and fit | Free shoot of two products |
+| [Pixofix](https://www.pixofix.com/services/ai-fashion-photoshoot) | Not stated on this page | Flat lays, ghost mannequin shots, on-model photos | Its team checks fit, fabric and color on every image | Free sample |
 | [R2G Studios](https://www.r2gstudios.com/fashion-photography) | Not stated | Flat lay, hanger or mannequin photos, phone photos are fine | Its team compares every image with the garment | Free sample image |
 | [Scrim Studio](https://scrimstudio.co.uk/) | London, UK | Flat lays, ghost mannequin shots, studio product images | A photographer checks every image | A few pilot clients |
 | [Sellora Studio](https://www.sellorastudios.com/) | Not stated on its home page | Flat lay, ghost mannequin or hanger photos, sharp phone photos | Every image goes through an acceptance checklist | You approve the first images before the full batch |
