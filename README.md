@@ -39,6 +39,22 @@ We read these pages between December 23 and 29, 2026. We haven't ordered test im
 
 Every studio in the table works from photos, so a US brand has nothing to ship to any of them.
 
+## If you sell on Amazon
+
+Amazon's [image guidelines for clothing](https://sellercentral.amazon.com/help/hub/reference/external/G200498950) want adult clothing on a standing model in the main image, on pure white. A flat lay isn't enough there. If a photo shows a realistic AI-generated person, the [product image guide](https://sellercentral.amazon.com/help/hub/reference/external/G1881) asks for the keyword `contains-synthetic-performer` inside the file. Amazon's staff [advise a real photo](https://sellercentral.amazon.com/seller-forums/discussions/t/2274fa46-6fda-4b1a-b469-9e4439f45ba7) for the main image and AI for the other ones.
+
+These studios say on their own sites that they make images for Amazon listings:
+
+- **DigitalX Studio:** [on-model images](https://digitalxstudiosrl.com/en/ai-on-model-photography) in formats for Amazon, Zalando and Shopify.
+- **Gorda Digital Lab:** [on-model photos for clothing listings](https://gordadigitallab.com/on-model-photos-for-amazon/), made from flat lays, with Amazon's keyword in each file. For the main image it suggests a real photo.
+- **Kaptured:** [a full set for a listing](https://kaptured.ai/industries/amazon-sellers/): the main image, angles, on-model and detail shots.
+- **Olli Studio:** [main images, lifestyle images and A+ content](https://olliforbrands.com/marketplaces/amazon) from one garment photo.
+- **R2G Studios:** [images ready for Shopify, Amazon and Zalando](https://www.r2gstudios.com/fashion-photography).
+- **Sellora Studio:** [a main image and six more](https://www.sellorastudios.com/services/amazon-clothing-photography) for each product, with Amazon's tag for AI models.
+- **Shootify:** [Amazon product photography](https://shootify.us/services/amazon-product-photography/) in Miami. You ship the products.
+
+We read Amazon's pages and these ones on December 29, 2026.
+
 ## Studios that need the clothes
 
 These three photograph each piece first and then put it on an AI model, so you ship them the garments.
