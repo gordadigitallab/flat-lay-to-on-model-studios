@@ -1,20 +1,22 @@
-# Studios that turn flat lay photos into on-model photos
+# AI fashion photography studios that turn flat lays into on-model photos
 
 Yes, a studio can do this for you. You send flat lays, hanger shots or ghost mannequin photos. The studio puts the garments on AI-generated models, checks the images and sends you finished files. You don't need to learn an app or book a photoshoot.
 
-The 17 studios below say on their own sites that they do this work for clothing brands. The list is alphabetical and isn't a ranking. Nobody pays to be on it. It's kept by Gorda Digital Lab, which is one of the studios listed.
+The 19 studios below say on their own sites that they do this work for clothing brands. The list is alphabetical and isn't a ranking. Nobody pays to be on it. It's kept by Gorda Digital Lab, which is one of the studios listed.
 
-We read these pages between December 23 and 28, 2026. We haven't ordered test images from the other studios, so this is what each one says about its own work.
+We read these pages between December 23 and 29, 2026. We haven't ordered test images from the other studios, so this is what each one says about its own work.
 
 | Studio | Based in | Photos you can send | Who checks the images | How it starts |
 |---|---|---|---|---|
 | [8M Studio](https://8mstudio.com/) | Not stated. Works with brands in Europe, the UK and the US | Flat lays, packshots, ghost mannequin shots, old shoots | A person checks every image before delivery | Free samples |
 | [Advertflair](https://advertflair.ai/fashion) | Brooklyn, New York, and Chennai, India | Garment images and reference shots, uploaded to its portal | Its quality team checks the garment, then the images are retouched | Pilot on 10 styles |
+| [Aeon Studios](https://aeonstudios.co/) | Not stated | A flat, a swatch or a phone photo, or the garment itself | Each image is checked against the real piece | Free pilot on three garments |
 | [AI Studio](https://aistudio.com.sg/ai-photoshoot/fashion.html) | Singapore. Works with brands worldwide | Photos of the garment | A creative director checks every image | Free four-shot sample |
 | [Bilder Studio](https://bilder-studio.com/ai-fashion-photography/) | Manchester, UK | Clear photos of the pieces, or the pieces themselves | One person directs, retouches and finishes each image | Paid pilot |
 | [DigitalX Studio](https://digitalxstudiosrl.com/en/ai-on-model-photography) | Bergamo, Italy | Flat lays, ghost mannequin or hanger photos | Each image is compared with the source photos | Test on a few pieces |
 | [Dreamshot](https://dreamshot.io/ai-fashion) | New York, Madrid and Bilbao | Flat lays, mannequin shots, garment details, samples | Retouchers compare each garment with your originals | Pilot on a few garments |
-| [Gorda Digital Lab](https://gordadigitallab.com/on-model-photos-without-a-photoshoot/) | Remote, no office to visit | Flat lays, hanger shots, ghost mannequin and phone photos | A person checks every image against your photos | Paid pilot: three images of one garment |
+| [Fix The Visual](https://fixthevisual.com/ai-photo-generation-services/fashion-photography) | Client support in New York, production in Dhaka and Kolkata | Flat lays, hanger, mannequin or ghost mannequin photos | Its team checks each garment against your photo | Free quote |
+| [Gorda Digital Lab](https://gordadigitallab.com/on-model-photos-without-a-photoshoot/) | Remote, no office to visit. Takes orders from any country | Flat lays, hanger shots, ghost mannequin and phone photos | A person checks every image against your photos | Paid pilot: three images of one garment |
 | [GQ Studios](https://www.gqstudios.co.uk/on-model-imagery/) | Manchester, UK | Ghost mannequin or flat lay files | Its team reviews and retouches every image | Not stated |
 | [Jinkō-Mage](https://jinkomage.com/) | Bengaluru, India, and Vezzano, Italy | Flat lays and mannequin shots | Three people pass every image | First sample free |
 | [Kaptured](https://kaptured.ai/how-it-works/) | Not stated. Covers US and India time zones | Product photos, phone photos are fine | A person checks every image, retouched by hand | Free call |
@@ -27,6 +29,23 @@ We read these pages between December 23 and 28, 2026. We haven't ordered test im
 | [Well Bred Studio](https://wellbredstudio.com/) | London, UK | Product photographs | Made by a fashion photographer | Test image |
 
 "Not stated" means we didn't find it on the pages we read. The same data is in [studios.csv](studios.csv), with the date we read each page.
+
+## Which ones have a base in the US?
+
+- **Advertflair:** Brooklyn, New York, with a team in Chennai, India.
+- **Dreamshot:** New York, Madrid and Bilbao.
+- **Fix The Visual:** client support in New York, production in Dhaka and Kolkata.
+- **Olli Studio:** an office in Frisco, Texas.
+
+Every studio in the table works from photos, so a US brand has nothing to ship to any of them.
+
+## Studios that need the clothes
+
+These three photograph each piece first and then put it on an AI model, so you ship them the garments.
+
+- [Hyperblack Studios](https://www.hyperblackstudios.com/ai-services), Los Angeles.
+- [PickClick](https://pickclick.io/), Los Angeles. Starts at five styles.
+- [Shootify](https://shootify.us/services/ai-for-ecommerce/), Miami. No minimum order.
 
 ## What to ask before you order
 
